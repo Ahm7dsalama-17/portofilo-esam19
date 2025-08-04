@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>بورتفوليو عصام محمد عبدالهادي</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            transition: background-color 0.4s, color 0.4s;
+        }
+
+        .preloader {
+            position: fixed;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            background-color: #000;
+            color: #FFD700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            z-index: 1000;
+        }
+
+        header {
+            background-color: #1f1f1f;
+            padding: 40px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            box-shadow: 0 0 10px #FFD700;
+            animation: fadeIn 2s ease;
+        }
+
+        .toggle-btn {
+            position: absolute;
+            left: 20px;
+            top: 20px;
+            padding: 8px 16px;
+            background-color: #FFD700;
+            color: #000;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        h1 {
+            color: #FFD700;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        .section {
+            padding: 30px;
+            margin: 20px auto;
+            max-width: 800px;
+            background-color: #1e1e1e;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
+            animation: fadeUp 1s ease;
+        }
+
+        h2 {
+            color: #FFD700;
+            border-bottom: 2px solid #FFD700;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+        }
+
+        .contact span,
+        .contact a {
+            display: inline-block;
+            margin: 5px 10px;
+            color: #FFD700;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .buttons a {
+            padding: 10px 20px;
+            background-color: #FFD700;
+            color: #000;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            box-shadow: 0 0 5px #FFD700;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            background-color: #1f1f1f;
+            color: #ccc;
+        }
+
+        .social-icons a {
+            color: #FFD700;
+            font-size: 20px;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes fadeUp {
+            0% {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="preloader" id="preloader">
+        مرحبًا بك في البورتفوليو الخاص بعصام محمد عبدالهادي
+    </div>
+
+    <header>
+        <img src="/esam.porto/287543604_5269818569761422_3823494853090744693_n.jpg" alt="صورة عصام محمد">
+        <h1>عصام محمد عبدالهادي عبدالفتاح</h1>
+        <p>محاسب عام</p>
+        <!-- <button class="toggle-btn" onclick="toggleMode()">🌓 الوضع الليلي</button> -->
+    </header>
+
+    <div class="section contact">
+        <h2>معلومات الاتصال</h2>
+        <span>📍 السعودية - جدة حى الفيحاء - الرياض حى اليرموك</span>
+        <span>📅 22-11-1998</span>
+        <span>📞 +966559099447</span>
+        <a href="mailto:esamm5459@gmail.com">📧 esamm5459@gmail.com</a>
+        <div class="buttons">
+            <a href="mailto:esamm5459@gmail.com">📧 إرسال إيميل</a>
+            <a href="https://wa.me/966559099447" target="_blank">📱 واتساب</a>
+            <!-- <a href="#" download>📄 تحميل السيرة الذاتية</a> -->
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>الهدف الوظيفي</h2>
+        <p>العمل على تقديم تحليلات مالية دقيقة وإعداد تقارير مالية استراتيجية تدعم اتخاذ القرارات.</p>
+    </div>
+
+    <div class="section">
+        <h2>المؤهلات الأكاديمية</h2>
+        <p>بكالوريوس تجارة - شعبة محاسبة - جامعة كفر الشيخ (2016 - 2020)</p>
+    </div>
+
+    <div class="section">
+        <h2>الخبرات العملية</h2>
+        <ul>
+            <li>محاسب - مصنع الزهراني للبلك الآلي - الطائف</li>
+            <li>محاسب أول - مؤسسة خير المنال التجارية - جدة</li>
+            <li>محاسب عام - شركة بلوغيت العربية للمقاولات</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>المهارات</h2>
+        <ul>
+            <li>التسجيل المحاسبي وفق IFRS</li>
+            <li>استخدام أنظمة ERP مثل دفترة، إنفوسوفت، التالي برايم</li>
+            <li>إعداد التقارير المالية والدورية</li>
+            <li>الامتثال الضريبي والزكاة</li>
+            <li>التعامل مع الحسابات البنكية والرواتب WPS</li>
+            <li>الخبرة في الموارد البشرية والتأمينات والتأشيرات</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>اللغات</h2>
+        <ul>
+            <li>اللغة العربية: ممتاز</li>
+            <li>اللغة الإنجليزية: جيد</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>التسجيل في القائمة البريدية</h2>
+        <form>
+            <input type="email" placeholder="أدخل بريدك الإلكتروني" style="padding:10px;border:none;border-radius:5px;">
+            <button type="submit"
+                style="padding:10px;background:#FFD700;border:none;border-radius:5px;font-weight:bold;">تسجيل</button>
+        </form>
+    </div>
+
+    <footer>
+        <div class="social-icons">
+            <a href="https://wa.me/966559099447">📱</a>
+            <a href="mailto:esamm5459@gmail.com">✉️</a>
+            <a href="#">📄</a>
+            <a href="https://linkedin.com" target="_blank">🔗</a>
+        </div>
+        <p>&copy;Esam Mohamed </p>
+    </footer>
+
+    <script>
+        // إخفاء شاشة التحميل بعد 2.5 ثانية
+        window.addEventListener('load', function () {
+            setTimeout(function () {
+                document.getElementById('preloader').style.display = 'none';
+            }, 2500);
+        });
+
+        // الوضع الليلي
+        function toggleMode() {
+            document.body.classList.toggle('light-mode');
+        }
+    </script>
+</body>
+
+</html>
